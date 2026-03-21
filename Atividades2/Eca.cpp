@@ -13,16 +13,30 @@ int main (){
     int P;
     
     while (cin >> N >> P && (N != -1 || P != -1) ){
-        int freq[1001] = {0};
+        int freq[1001] = {0}; 
+        
+        int IDSrec;
+        int clonados = 0;
+    
+        for (int i = 0; i < P; i++){
+
+            cin >> IDSrec;
+            freq[IDSrec]++;
+        }
+
+        
+        for (int i = 0; i <= N; i++ ) {
+
+            if (freq[i] > 1){
+                clonados ++;
+            }
+
+        }
+        cout << clonados << endl;
     }
 
     
     
-    int IDSrec;
-    for (int i = 0; i < P; i++){
-
-        cin >> IDSrec;
-    }
     
     
     
