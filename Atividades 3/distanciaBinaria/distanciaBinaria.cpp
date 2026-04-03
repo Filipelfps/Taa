@@ -6,7 +6,7 @@ int main (){
     int T; // casos teste
     long long int x;
     long long int y; // numeros a serem comparados
-    int z; // resultado do x ^ y
+    long long int z; // resultado do x ^ y
     int resFinal;
 
     cin >> T;
@@ -17,17 +17,19 @@ int main (){
         z = x ^ y;
 
         int count = 0;
-        if (z ^ x){
-            resFinal == count++;
+        
+        while (z > 0 ){
+
+            count += (z & 1);
+            z >>= 1;
+            
         }
 
-        
-
-
+        cout << count << endl;
 
     }
 
-    cout << resFinal << endl;
+   
 
     return 0;
 }
