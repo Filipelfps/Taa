@@ -6,9 +6,10 @@ int main (){
 
     int N; // numero impar de inteiros na festa
     int X; // valores
-    int abandonado = 0; // numero abandonado inicializado em zero
-
+   
     while (cin >> N && (N != -1) ){
+
+    int abandonado = 0; // numero abandonado inicializado em zero
 
         for (int i = 0; i < N; i++){
             cin >> X;
@@ -16,7 +17,7 @@ int main (){
 
         }
 
-        cout << abandonado;
+        cout << abandonado << endl;
 
     }
 
